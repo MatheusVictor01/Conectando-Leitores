@@ -193,3 +193,4 @@ Projeto desenvolvido em equipe de 3 QA Testers durante o voluntariado na Qa.Code
 | **Matheus Victor Costa Nunes** | Responsável principal pela collection `00_User`,`01_Auth`,`03_Admin` + colaboração nas demais | [@MatheusVictor01](https://github.com/MatheusVictor01) |
 | **Elifas Martins Zaire Andrade** | Colaboração em todas as collections | [@ElifasMartinsZaireAndrade](https://github.com/ElifasMartinsZaireAndrade) |
 | **Arthur Neres** | Colaboração em todas as collections | [@ArthuuurDev](https://github.com/ArthuuurDev) |
+| **carlos Eduardo Ventura Silva** | Responsável pelo Backend e Frontend | [@cadu-ventura](https://github.com/cadu-ventura) |
